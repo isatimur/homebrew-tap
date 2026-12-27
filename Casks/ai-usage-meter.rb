@@ -1,6 +1,6 @@
 cask "ai-usage-meter" do
-  version "0.1.10"
-  sha256 "ab3ad2af8c85bdac8320128283ec5f4d26fdf5a1cf9af67458e41cf3b72be0e4"
+  version "0.1.11"
+  sha256 "d130735103083e41f2a7b8bf3b8c1b4f092d7ce0017f3878ed8e356e72733d23"
 
   url "https://github.com/isatimur/ai-usage-meter/releases/download/v#{version}/AIUsageMeter-#{version}.dmg"
   name "AI Usage Meter"
